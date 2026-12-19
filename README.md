@@ -1,109 +1,170 @@
-# 👋 Hi, I'm Israr Hussain
+<div align="center">
 
-### 🤖 Agentic AI Engineer | Generative AI | LLMs | RAG | Machine Learning
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Israr%20Hussain&fontSize=62&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Agentic%20AI%20Engineer%20%7C%20LLMs%20%7C%20RAG%20%7C%20Machine%20Learning&descSize=20&descAlignY=58" width="100%" alt="Israr Hussain header"/>
 
-## 🧭 About Me
+<a href="https://github.com/IsrarHussain747">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1200&color=36BCF7&center=true&vCenter=true&width=720&height=50&lines=Building+autonomous+AI+agents+%F0%9F%A4%96;Shipping+production+RAG+applications+%F0%9F%93%9A;Turning+LLMs+into+real-world+products+%E2%9A%A1" alt="Typing animation"/>
+</a>
 
-I'm an **Agentic AI Engineer and Machine Learning Engineer** passionate about building intelligent, autonomous AI systems that solve real-world problems.
+<br>
 
-My work focuses on developing AI agents, multi-agent systems, LLM-powered applications, and Retrieval-Augmented Generation (RAG) solutions. I enjoy combining modern AI frameworks, machine learning techniques, and backend technologies to transform ideas into practical, scalable AI applications.
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-Get%20in%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://github.com/IsrarHussain747?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore-181717?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/></a>
 
-I have hands-on experience across Generative AI, Natural Language Processing, Computer Vision, Deep Learning, and AI application development.
+<br><br>
 
-🔭 **Currently Working On:** Developing intelligent AI agents, agentic workflows, RAG applications, and LLM-powered solutions.
+![Open to Work](https://img.shields.io/badge/🟢_Open_to-AI_Engineering_Roles_%26_Freelance-2ea44f?style=flat-square)
+![Profile Views](https://komarev.com/ghpvc/?username=IsrarHussain747&label=Profile%20Views&color=0e75b6&style=flat-square)
 
-🌱 **Currently Exploring:** Advanced Agentic AI, LangGraph, Model Context Protocol (MCP), multi-agent orchestration, LLM fine-tuning, LoRA, PEFT, and quantization.
-
-🤝 **Open To:** AI Engineering opportunities, freelance projects, technical collaborations, and open-source contributions.
-
-📫 **Contact:** [your-email@example.com](mailto:your-email@example.com)
-
-🔗 **LinkedIn:** [Connect with me](https://linkedin.com/in/israr-hussain-b99418255/)
-
----
-
-## 🛠️ Technical Skills
-
-**Programming Languages**
-- Python, JavaScript, SQL
-
-**Agentic AI & Generative AI**
-- AI Agents, Multi-Agent Systems, LangChain, LangGraph
-- LLMs, RAG, Prompt Engineering, MCP
-- OpenAI, Groq, Cohere
-
-**Machine Learning & Deep Learning**
-- Scikit-learn, TensorFlow, Keras, PyTorch
-- Neural Networks, CNNs, Transfer Learning
-- Model Training, Evaluation, and Optimization
-
-**Natural Language Processing**
-- Transformers, BERT, GPT
-- Text Classification, NER, Semantic Search
-- Embeddings and Vector Search
-
-**Computer Vision**
-- OpenCV, YOLOv8, Faster R-CNN, SSD
-- Object Detection, Image Classification
-- Image Processing
-
-**Backend & Databases**
-- FastAPI, Flask, Node.js
-- PostgreSQL, SQL, ChromaDB, FAISS, Supabase
-
-**Cloud & Development Tools**
-- AWS, GCP, Docker
-- Git, GitHub, VS Code
+</div>
 
 ---
 
-## 🎯 Focus Areas
+## 👨‍💻 About Me
 
-| Area | Technologies & Skills |
-|---|---|
-| Agentic AI | AI Agents, LangGraph, MCP, Multi-Agent Systems |
-| Generative AI | LLMs, RAG, Prompt Engineering, Fine-tuning |
-| Machine Learning | Classification, Regression, Model Evaluation |
-| Deep Learning | CNNs, RNNs, Transformers, Transfer Learning |
-| NLP | BERT, GPT, Embeddings, Semantic Search |
-| Computer Vision | YOLO, Object Detection, Image Segmentation |
-| AI Development | FastAPI, Python, API Integrations |
-| Vector Databases | ChromaDB, FAISS, Semantic Retrieval |
+I build **intelligent, autonomous AI systems** that solve real problems. My focus is **AI agents, multi-agent workflows, LLM applications, and Retrieval-Augmented Generation (RAG)**, backed by a solid foundation in machine learning, NLP, and computer vision, and production-minded backend engineering with FastAPI.
 
----
-
-## 📌 Featured Projects
-
-**1. PulseID – AI-Enabled Digital Medical Identity System**
-- AI-powered healthcare platform with RAG-based medical information retrieval.
-- LLM-powered chatbot for answering questions from patient records.
-- Emergency QR-based medical identity and secure access.
-
-**2. AI Document Intelligence Agent**
-- Document processing and intelligent information retrieval.
-- RAG architecture using Cohere embeddings and ChromaDB.
-- FastAPI backend for document upload and querying.
-
-**3. AI Study Planner**
-- AI-powered study planning application.
-- Backend development using Python and FastAPI.
-
-**4. Python Hands-On Projects**
-- Practical Python programming and machine learning implementations.
-- Data analysis, model development, and experimentation.
+<table>
+  <tr>
+    <td>🔭 <b>Building</b></td>
+    <td>AI agents, agentic workflows, RAG apps, and LLM-powered products</td>
+  </tr>
+  <tr>
+    <td>🌱 <b>Exploring</b></td>
+    <td>LangGraph · Model Context Protocol (MCP) · multi-agent orchestration · LoRA / PEFT fine-tuning · quantization</td>
+  </tr>
+  <tr>
+    <td>🤝 <b>Open to</b></td>
+    <td>AI Engineering roles · freelance projects · technical collaboration · open source</td>
+  </tr>
+</table>
 
 ---
 
-## 📊 GitHub Statistics
+## 🚀 Featured Projects
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=israrhussainglt&show_icons=true&theme=tokyonight&hide_border=true)
+<table>
+  <tr>
+    <td width="50%" valign="top">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=israrhussainglt&layout=compact&theme=tokyonight&hide_border=true)
+### 🏥 PulseID
+**AI-Enabled Digital Medical Identity System**
+
+Healthcare platform that gives patients and first responders fast, secure access to medical information.
+
+- RAG-based medical information retrieval
+- LLM chatbot answering questions from patient records
+- Emergency QR-based identity with secure access
+
+![RAG](https://img.shields.io/badge/RAG-0A66C2?style=flat-square)
+![LLM](https://img.shields.io/badge/LLM-8A2BE2?style=flat-square)
+![Healthcare AI](https://img.shields.io/badge/Healthcare_AI-2ea44f?style=flat-square)
+
+[🔗 View Project](https://github.com/IsrarHussain747/REPO-NAME)
+
+</td>
+    <td width="50%" valign="top">
+
+### 📄 AI Document Intelligence Agent
+**Chat with your documents**
+
+Upload documents and get accurate answers in natural language through a retrieval pipeline.
+
+- RAG with **Cohere** embeddings + **ChromaDB**
+- **FastAPI** backend for upload and querying
+- Intelligent retrieval across processed documents
+
+![Cohere](https://img.shields.io/badge/Cohere-39594D?style=flat-square)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+
+[🔗 View Project](https://github.com/IsrarHussain747/REPO-NAME)
+
+</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+
+### 📚 AI Study Planner
+**Personalized study plans, powered by AI**
+
+AI-driven application that builds study schedules around the learner.
+
+- Backend built with **Python** and **FastAPI**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+
+[🔗 View Project](https://github.com/IsrarHussain747/REPO-NAME)
+
+</td>
+    <td width="50%" valign="top">
+
+### 🔢 SVHN Digit Classifier
+**Deep learning on real-world images**
+
+A **CNN** that classifies digits from the Street View House Numbers dataset, captured from real street imagery.
+
+- Convolutional Neural Network
+- Image classification pipeline
+
+![CNN](https://img.shields.io/badge/CNN-EE4C2C?style=flat-square)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-FF6F00?style=flat-square)
+
+[🔗 View Project](https://github.com/IsrarHussain747/SVHN_dataset)
+
+</td>
+  </tr>
+</table>
+
+<div align="center">
+
+🐍 **More:** [Python Hands-On Projects](https://github.com/IsrarHussain747/Python_HandsOn_Projects) · [Geometric Transformations](https://github.com/IsrarHussain747/Geometrics_transformation)
+
+</div>
 
 ---
 
-## 🤝 Let's Connect
+## 🛠️ Tech Stack
 
-I'm always interested in connecting with AI engineers, developers, researchers, and people building innovative AI solutions.
+<div align="center">
 
-**Let's build something intelligent together!** 🚀
+<img src="https://skillicons.dev/icons?i=python,js,fastapi,flask,nodejs,postgres,pytorch,tensorflow,sklearn,opencv,docker,aws,gcp,git,github,vscode&perline=8" alt="Tech stack"/>
+
+</div>
+
+| | |
+|:--|:--|
+| **🤖 Agentic & GenAI** | LangChain · LangGraph · MCP · OpenAI · Groq · Cohere · RAG · Prompt Engineering · Multi-Agent Systems |
+| **🧠 ML & Deep Learning** | Scikit-learn · TensorFlow · Keras · PyTorch · CNNs · Transfer Learning |
+| **💬 NLP** | Transformers · BERT · GPT · Embeddings · Semantic Search · NER · Text Classification |
+| **👁️ Computer Vision** | OpenCV · YOLOv8 · Faster R-CNN · SSD · Object Detection |
+| **🗄️ Data & Vector DBs** | PostgreSQL · SQL · Supabase · ChromaDB · FAISS |
+| **⚙️ Backend & Cloud** | FastAPI · Flask · Node.js · Docker · AWS · GCP |
+
+---
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=IsrarHussain747&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IsrarHussain747&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+
+</div>
+
+---
+
+## 🤝 Let's Build Something Intelligent
+
+I'm always happy to talk with AI engineers, researchers, and teams building with LLMs and agents. If you have a project, an opportunity, or an idea, reach out.
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%" alt="footer"/>
+
+</div>
